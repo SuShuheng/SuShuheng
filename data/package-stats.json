@@ -1,115 +1,115 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "npm": {
     "packages": 3,
-    "monthly": 1267,
-    "total": 4324,
-    "monthly_display": "1,267",
-    "total_display": "4,324"
+    "monthly": 1282,
+    "total": 4357,
+    "monthly_display": "1,282",
+    "total_display": "4,357"
   },
   "pypi": {
     "packages": 8,
-    "monthly": 1034,
-    "total": 4790,
-    "monthly_display": "1,034",
-    "total_display": "4,790"
+    "monthly": 998,
+    "total": 4756,
+    "monthly_display": "998",
+    "total_display": "4,756"
   },
   "combined": {
     "packages": 11,
-    "monthly": 2301,
-    "total": 9114,
-    "monthly_display": "2,301",
-    "total_display": "9,114"
+    "monthly": 2280,
+    "total": 9113,
+    "monthly_display": "2,280",
+    "total_display": "9,113"
   },
   "packages": {
     "dsh-budget-view": {
       "platform": "npm",
       "version": "0.5.2",
-      "monthly": 993,
-      "total": 2367,
-      "monthly_display": "993",
-      "total_display": "2,367"
+      "monthly": 1000,
+      "total": 2387,
+      "monthly_display": "1,000",
+      "total_display": "2,387"
     },
     "dsh-thinking-effort-slide-bar": {
       "platform": "npm",
       "version": "1.5.8",
-      "monthly": 159,
-      "total": 1466,
-      "monthly_display": "159",
-      "total_display": "1,466"
+      "monthly": 160,
+      "total": 1470,
+      "monthly_display": "160",
+      "total_display": "1,470"
     },
     "dsh-windows-acl-logon-dacl-fix": {
       "platform": "npm",
       "version": "0.1.0",
-      "monthly": 115,
-      "total": 491,
-      "monthly_display": "115",
-      "total_display": "491"
+      "monthly": 122,
+      "total": 500,
+      "monthly_display": "122",
+      "total_display": "500"
     },
     "se-cli": {
       "platform": "pypi",
       "version": "0.1.3",
-      "monthly": 31,
-      "total": 485,
-      "monthly_display": "31",
-      "total_display": "485"
+      "monthly": 35,
+      "total": 456,
+      "monthly_display": "35",
+      "total_display": "456"
     },
     "dglz": {
       "platform": "pypi",
       "version": "0.1.46",
-      "monthly": 601,
-      "total": 2278,
-      "monthly_display": "601",
-      "total_display": "2,278"
+      "monthly": 606,
+      "total": 2275,
+      "monthly_display": "606",
+      "total_display": "2,275"
     },
     "nrdp-cli": {
       "platform": "pypi",
       "version": "0.1.8",
       "monthly": 36,
-      "total": 208,
+      "total": 198,
       "monthly_display": "36",
-      "total_display": "208"
+      "total_display": "198"
     },
     "btvit-cli": {
       "platform": "pypi",
       "version": "0.2.8",
-      "monthly": 160,
-      "total": 828,
-      "monthly_display": "160",
-      "total_display": "828"
+      "monthly": 132,
+      "total": 830,
+      "monthly_display": "132",
+      "total_display": "830"
     },
     "jwztumor": {
       "platform": "pypi",
       "version": "1.0.30",
-      "monthly": 32,
-      "total": 362,
-      "monthly_display": "32",
-      "total_display": "362"
+      "monthly": 31,
+      "total": 363,
+      "monthly_display": "31",
+      "total_display": "363"
     },
     "btsp-cli": {
       "platform": "pypi",
       "version": "0.1.0",
-      "monthly": 40,
-      "total": 146,
-      "monthly_display": "40",
-      "total_display": "146"
+      "monthly": 20,
+      "total": 147,
+      "monthly_display": "20",
+      "total_display": "147"
     },
     "eip-cli": {
       "platform": "pypi",
       "version": "1.0.8",
-      "monthly": 53,
-      "total": 200,
-      "monthly_display": "53",
-      "total_display": "200"
+      "monthly": 55,
+      "total": 202,
+      "monthly_display": "55",
+      "total_display": "202"
     },
     "obshare-cli": {
       "platform": "pypi",
       "version": "0.2.2",
-      "monthly": 81,
-      "total": 283,
-      "monthly_display": "81",
-      "total_display": "283"
+      "monthly": 83,
+      "total": 285,
+      "monthly_display": "83",
+      "total_display": "285"
     }
   }
 }
