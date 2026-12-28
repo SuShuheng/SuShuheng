@@ -1,115 +1,115 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "npm": {
     "packages": 3,
-    "monthly": 1311,
-    "total": 4460,
-    "monthly_display": "1,311",
-    "total_display": "4,460"
+    "monthly": 1389,
+    "total": 4727,
+    "monthly_display": "1,389",
+    "total_display": "4,727"
   },
   "pypi": {
     "packages": 8,
-    "monthly": 995,
-    "total": 4702,
-    "monthly_display": "995",
-    "total_display": "4,702"
+    "monthly": 987,
+    "total": 4662,
+    "monthly_display": "987",
+    "total_display": "4,662"
   },
   "combined": {
     "packages": 11,
-    "monthly": 2306,
-    "total": 9162,
-    "monthly_display": "2,306",
-    "total_display": "9,162"
+    "monthly": 2376,
+    "total": 9389,
+    "monthly_display": "2,376",
+    "total_display": "9,389"
   },
   "packages": {
     "dsh-budget-view": {
       "platform": "npm",
       "version": "0.5.2",
-      "monthly": 1012,
-      "total": 2451,
-      "monthly_display": "1,012",
-      "total_display": "2,451"
+      "monthly": 854,
+      "total": 2480,
+      "monthly_display": "854",
+      "total_display": "2,480"
     },
     "dsh-thinking-effort-slide-bar": {
       "platform": "npm",
-      "version": "1.5.8",
-      "monthly": 149,
-      "total": 1475,
-      "monthly_display": "149",
-      "total_display": "1,475"
+      "version": "1.6.0",
+      "monthly": 364,
+      "total": 1692,
+      "monthly_display": "364",
+      "total_display": "1,692"
     },
     "dsh-windows-acl-logon-dacl-fix": {
       "platform": "npm",
       "version": "0.1.0",
-      "monthly": 150,
-      "total": 534,
-      "monthly_display": "150",
-      "total_display": "534"
+      "monthly": 171,
+      "total": 555,
+      "monthly_display": "171",
+      "total_display": "555"
     },
     "se-cli": {
       "platform": "pypi",
       "version": "0.1.3",
-      "monthly": 33,
-      "total": 424,
-      "monthly_display": "33",
-      "total_display": "424"
+      "monthly": 31,
+      "total": 422,
+      "monthly_display": "31",
+      "total_display": "422"
     },
     "dglz": {
       "platform": "pypi",
       "version": "0.1.46",
       "monthly": 627,
-      "total": 2279,
+      "total": 2255,
       "monthly_display": "627",
-      "total_display": "2,279"
+      "total_display": "2,255"
     },
     "nrdp-cli": {
       "platform": "pypi",
       "version": "0.1.8",
-      "monthly": 34,
-      "total": 200,
-      "monthly_display": "34",
-      "total_display": "200"
+      "monthly": 33,
+      "total": 198,
+      "monthly_display": "33",
+      "total_display": "198"
     },
     "btvit-cli": {
       "platform": "pypi",
       "version": "0.2.8",
       "monthly": 131,
-      "total": 809,
+      "total": 805,
       "monthly_display": "131",
-      "total_display": "809"
+      "total_display": "805"
     },
     "jwztumor": {
       "platform": "pypi",
       "version": "1.0.30",
       "monthly": 30,
-      "total": 363,
+      "total": 361,
       "monthly_display": "30",
-      "total_display": "363"
+      "total_display": "361"
     },
     "btsp-cli": {
       "platform": "pypi",
       "version": "0.1.0",
       "monthly": 20,
-      "total": 144,
+      "total": 142,
       "monthly_display": "20",
-      "total_display": "144"
+      "total_display": "142"
     },
     "eip-cli": {
       "platform": "pypi",
       "version": "1.0.8",
       "monthly": 50,
-      "total": 198,
+      "total": 196,
       "monthly_display": "50",
-      "total_display": "198"
+      "total_display": "196"
     },
     "obshare-cli": {
       "platform": "pypi",
       "version": "0.2.2",
-      "monthly": 70,
-      "total": 285,
-      "monthly_display": "70",
-      "total_display": "285"
+      "monthly": 65,
+      "total": 283,
+      "monthly_display": "65",
+      "total_display": "283"
     }
   }
 }
